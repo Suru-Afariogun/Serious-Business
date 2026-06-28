@@ -1,0 +1,364 @@
+fileFormatVersion: 2
+guid: 652fcf8c57db36247910f53274215204
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8952431303048484018
+    second: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_0
+  - first:
+      213: 7398748041271832060
+    second: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_1
+  - first:
+      213: -8099474657525100578
+    second: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_2
+  - first:
+      213: 1639446364313155254
+    second: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_3
+  - first:
+      213: -8893769483405003444
+    second: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_4
+  - first:
+      213: 7570222622182565142
+    second: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_5
+  - first:
+      213: -8090741351462455515
+    second: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_6
+  - first:
+      213: 7936012440751307299
+    second: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_7
+  - first:
+      213: -5965403938222213319
+    second: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_0
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 2898
+        width: 1191
+        height: 1044
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b25b1792392c380800000000000000
+      internalID: -8952431303048484018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_1
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1405
+        width: 807
+        height: 1099
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdef9ea422ada660800000000000000
+      internalID: 7398748041271832060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_2
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 782
+        width: 1081
+        height: 444
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf00fa36b2e89f80800000000000000
+      internalID: -8099474657525100578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_3
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 1142
+        width: 126
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6f03d38cb70c610800000000000000
+      internalID: 1639446364313155254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_4
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 986
+        width: 124
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c457f6ba6cbf29480800000000000000
+      internalID: -8893769483405003444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_5
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 804
+        width: 126
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61561d9bd55de0960800000000000000
+      internalID: 7570222622182565142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_6
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 328
+        width: 488
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52734808b99e7bf80800000000000000
+      internalID: -8090741351462455515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_7
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 532
+        width: 161
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32aff00a441622e60800000000000000
+      internalID: 7936012440751307299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_8
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 12
+        width: 794
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9377c8869b0a63da0800000000000000
+      internalID: -5965403938222213319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_0: -8952431303048484018
+      Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_1: 7398748041271832060
+      Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_2: -8099474657525100578
+      Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_3: 1639446364313155254
+      Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_4: -8893769483405003444
+      Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_5: 7570222622182565142
+      Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_6: -8090741351462455515
+      Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_7: 7936012440751307299
+      Serious Suru RPG mode asset sprite sheet 6 for Juniper dev game Jam_8: -5965403938222213319
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

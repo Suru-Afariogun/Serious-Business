@@ -1,0 +1,4 @@
+{
+  "name": "Preserve Aspect",
+  "description": "Centers the game canvas and preserves its aspect ratio in the browser without stretching."
+}

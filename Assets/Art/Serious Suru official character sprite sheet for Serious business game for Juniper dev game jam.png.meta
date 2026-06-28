@@ -1,0 +1,718 @@
+fileFormatVersion: 2
+guid: ee416c944c6722947b1954c4c98a4107
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5029976692880864049
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_0
+  - first:
+      213: 4334601263561935752
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_1
+  - first:
+      213: 7460827426541331068
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_2
+  - first:
+      213: 513014934848063028
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_3
+  - first:
+      213: -2499287788184379236
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_4
+  - first:
+      213: -8665794723202233327
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_5
+  - first:
+      213: 1181430796422549202
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_6
+  - first:
+      213: 7696013286383949312
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_7
+  - first:
+      213: -8739442445794262006
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_8
+  - first:
+      213: -1251028189623522730
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_9
+  - first:
+      213: -3123606310654574639
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_10
+  - first:
+      213: -7788407642533757619
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_11
+  - first:
+      213: 3775451519960667094
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_12
+  - first:
+      213: 8727491295810091698
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_13
+  - first:
+      213: 7868498115498171200
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_14
+  - first:
+      213: -1184157563631885950
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_15
+  - first:
+      213: -4605686594072097275
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_16
+  - first:
+      213: -4791817377273980349
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_17
+  - first:
+      213: -6622750586250261258
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_18
+  - first:
+      213: 6747536112169049110
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_19
+  - first:
+      213: 6198268261246248376
+    second: Serious Suru official character sprite sheet for Serious business game
+      for Juniper dev game jam_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_0
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 3465
+        width: 280
+        height: 523
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc875809dee13ab0800000000000000
+      internalID: -5029976692880864049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_1
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 3465
+        width: 282
+        height: 521
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b819d22e8972c30800000000000000
+      internalID: 4334601263561935752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_2
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 3458
+        width: 284
+        height: 518
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72ec79e30f2a8760800000000000000
+      internalID: 7460827426541331068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_3
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 3437
+        width: 337
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436c61c7d589e1700800000000000000
+      internalID: 513014934848063028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2879
+        width: 352
+        height: 498
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c906cc99ffeb05dd0800000000000000
+      internalID: -2499287788184379236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_5
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2875
+        width: 294
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c8313dc99ecb780800000000000000
+      internalID: -8665794723202233327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_6
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 2866
+        width: 374
+        height: 491
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de0973cc09456010800000000000000
+      internalID: 1181430796422549202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_7
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 2830
+        width: 317
+        height: 566
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0061a990f4bbdca60800000000000000
+      internalID: 7696013286383949312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_8
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 2227
+        width: 280
+        height: 524
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04467b266347b680800000000000000
+      internalID: -8739442445794262006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_9
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 2223
+        width: 283
+        height: 527
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a6d716d7473aee0800000000000000
+      internalID: -1251028189623522730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_10
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 2180
+        width: 361
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dff34b2c98b6a4d0800000000000000
+      internalID: -3123606310654574639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1730
+        width: 49
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d76dc83840ae390800000000000000
+      internalID: -7788407642533757619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_12
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1456
+        width: 295
+        height: 518
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3d6f97729156430800000000000000
+      internalID: 3775451519960667094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_13
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1449
+        width: 295
+        height: 518
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2baf213e7174e1970800000000000000
+      internalID: 8727491295810091698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_14
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1448
+        width: 295
+        height: 518
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b5912d855823d60800000000000000
+      internalID: 7868498115498171200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_15
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 1423
+        width: 298
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28121a548f6019fe0800000000000000
+      internalID: -1184157563631885950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_16
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 653
+        width: 298
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ecd85d1705510c0800000000000000
+      internalID: -4605686594072097275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_17
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 898
+        width: 169
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a5a07cb7b008db0800000000000000
+      internalID: -4791817377273980349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_18
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 640
+        width: 298
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc0b8e3e634714a0800000000000000
+      internalID: -6622750586250261258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_19
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 726
+        width: 264
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61cd4f2185014ad50800000000000000
+      internalID: 6747536112169049110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serious Suru official character sprite sheet for Serious business game
+        for Juniper dev game jam_20
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 65
+        width: 298
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5292ec42ca40650800000000000000
+      internalID: 6198268261246248376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_0: -5029976692880864049
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_1: 4334601263561935752
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_10: -3123606310654574639
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_11: -7788407642533757619
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_12: 3775451519960667094
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_13: 8727491295810091698
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_14: 7868498115498171200
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_15: -1184157563631885950
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_16: -4605686594072097275
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_17: -4791817377273980349
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_18: -6622750586250261258
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_19: 6747536112169049110
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_2: 7460827426541331068
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_20: 6198268261246248376
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_3: 513014934848063028
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_4: -2499287788184379236
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_5: -8665794723202233327
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_6: 1181430796422549202
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_7: 7696013286383949312
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_8: -8739442445794262006
+      Serious Suru official character sprite sheet for Serious business game for Juniper dev game jam_9: -1251028189623522730
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
